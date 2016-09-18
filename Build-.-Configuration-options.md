@@ -1,3 +1,4 @@
+<pre>
 Running generated-configure.sh
 `configure' configures OpenJDK jdk8 to adapt to many kinds of systems.
 
@@ -247,3 +248,4 @@ Additional (non-autoconf) OpenJDK Options:
 
 Please be aware that, when cross-compiling, the OpenJDK configure script will
 generally use 'target' where autoconf traditionally uses 'host'.
+</pre>
