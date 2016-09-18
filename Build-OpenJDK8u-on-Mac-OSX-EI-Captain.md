@@ -19,7 +19,7 @@ Install mercurial (if not present, already). Check by writing hg --version on te
 Clone jdk8 from its mercurial repository: `hg clone http://hg.openjdk.java.net/jdk8u/jdk8u-dev/ openjdk8u`.
 Get the complete sources: 
 ```bash
-cd jdk8; 
+cd openjdk8u
 bash get_source.sh
 ```
 Wait for completing the download.
