@@ -51,4 +51,71 @@ If successful, this step would take approximately 30 minutes (I suggest installi
 
 # Build target directory
 
-
+build
+└── macosx-x86_64-normal-server-slowdebug
+    ├── corba
+    │   ├── btclasses
+    │   ├── btjars
+    │   ├── classes
+    │   ├── dist
+    │   ├── gensrc
+    │   ├── lib
+    │   └── logwrappers
+    ├── hotspot
+    │   ├── bsd_amd64_compiler2
+    │   ├── bsd_amd64_docs
+    │   └── dist
+    ├── images
+    │   ├── j2re-bundle
+    │   ├── j2re-image
+    │   ├── j2sdk-bundle
+    │   ├── j2sdk-image
+    │   ├── lib
+    │   ├── src
+    │   └── symbols
+    ├── jaxp
+    │   ├── classes
+    │   └── dist
+    ├── jaxws
+    │   ├── dist
+    │   ├── jaf_classes
+    │   └── jaxws_classes
+    ├── jdk
+    │   ├── bin
+    │   ├── break_iterator
+    │   ├── btclasses
+    │   ├── btclasses_rmic
+    │   ├── btnative
+    │   ├── classes
+    │   ├── classes_security
+    │   ├── demo
+    │   ├── democlasses
+    │   ├── demoobjs
+    │   ├── gen_profile_1
+    │   ├── gen_profile_2
+    │   ├── gen_profile_3
+    │   ├── gendocsrc_rmic
+    │   ├── gensrc
+    │   ├── gensrc_headers
+    │   ├── gensrc_jdwp_doc
+    │   ├── gensrc_jdwp_headers
+    │   ├── gensrc_no_srczip
+    │   ├── impsrc
+    │   ├── include
+    │   ├── jce
+    │   ├── lib
+    │   ├── objs
+    │   └── sample
+    ├── langtools
+    │   ├── btclasses
+    │   ├── classes
+    │   ├── dist
+    │   ├── gensrc
+    │   └── genstubs
+    ├── nashorn
+    │   ├── classes
+    │   ├── dist
+    │   ├── nasgen_classes
+    │   └── nashorn_classes
+    └── tmp
+        └── buildtimes
