@@ -1,6 +1,7 @@
 # Prebuild
 
 Mac OSX 10.11.8
+Host JDK 1.7
 
 ## Downgrade your Xcode!
 
@@ -27,9 +28,9 @@ Wait for completing the download.
 
 If './configure' fails with the error 'unable to find freetype', then you have to install it. It's easy to build and install freetype in Mac OS.
 
-Download https://sourceforge.net/projects/freetype/files/freetype2/2.6.2/freetype-2.6.2.tar.gz/download this archive
-Extract it
-cd into the folder and run
+- Download https://sourceforge.net/projects/freetype/files/freetype2/2.6.2/freetype-2.6.2.tar.gz/download 
+- Extract this archive
+- cd into the folder and run
 ```bash
 ./configure
 make
