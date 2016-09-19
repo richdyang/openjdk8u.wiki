@@ -33,7 +33,10 @@ Right click on hotspot project -> "Debug As -> Debug Configurations -> C/C++ App
 - toggle Disable auto build
 
 ### Arguments tab
+You can add any java options and arguments here. The below is mine:
+```
 -cp ${project_classpath:hotspot-probe} Main
+```
 
 ### Environment tab
 On Mac OSX, the equivalent of `LD_LIBRARY_PATH` is `DYLD_LIBRARY_PATH`.
