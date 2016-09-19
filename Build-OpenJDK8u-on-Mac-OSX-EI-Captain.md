@@ -44,7 +44,7 @@ For El Capitan, If you get 'couldn't understand kern.osversion' or The tested nu
 # Build jdk
 
 ```bash
-bash configure --with-xcode-path=/Applications/Xcode4/Xcode4.app --with-freetype-include=/usr/local/include/freetype2 --with-freetype-lib=/usr/local/lib --with-debug-level=slowdebug --enable-debug-symbols OBJCOPY=/usr/local/bin/gobjcopy
+bash configure --with-xcode-path=/Applications/Xcode4/Xcode4.app --with-freetype-include=/usr/local/include/freetype2 --with-freetype-lib=/usr/local/lib --with-debug-level=slowdebug --enable-debug-symbols --disable-zip-debug-info OBJCOPY=/usr/local/bin/gobjcopy
 make images
 ```
 NOTE: to get `objcopy`, install by `brew install binutils`
