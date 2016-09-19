@@ -24,14 +24,15 @@ Right click on hotspot project -> properties -> C/C++ General -> Paths and Symbo
 
 ## Debug configuration
 Right click on hotspot project -> Debug As -> Debug Configurations -> C/C++ Application -> New
-Main tab:
+
+### Main tab
 - C/C++ Application: choose /User/Richard/openjdk8u/build/linux-x86_64-normal-server-slowdebug/jdk/bin/java
 - toggle Disable auto build
 
-Arguments tab:
+### Arguments tab
 -cp ${project_classpath:hotspot-probe} Main
 
-Environment tab:
+### Environment tab
 LD_LIBRARY_PATH=/home/haogrgr/opt/myopenjdk/build/linux-x86_64-normal-server-slowdebug/hotspot/linux_amd64_compiler2/debug
 JAVA_HOME=/User/Richard/openjdk8u/build/linux-x86_64-normal-server-slowdebug/jdk
 CLASSPATH=.:/User/Richard/openjdk8u/build/linux-x86_64-normal-server-slowdebug/jdk/bin:${project_classpath:hotspot-probe}
