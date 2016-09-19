@@ -50,7 +50,8 @@ make images
 If successful, this step would take approximately 30 minutes (I suggest installing ccache for faster re-builds). If some error is thrown, try the patches mentioned in the next section.
 
 # Build target directory
-<pre>
+You will take several minutes to build the images. Once successfully, you can find the build in `/opt/openjdk8u/build`.
+```
 build
 └── macosx-x86_64-normal-server-slowdebug
     ├── corba
@@ -119,4 +120,4 @@ build
     │   └── nashorn_classes
     └── tmp
         └── buildtimes
-</pre>
+```
