@@ -123,3 +123,6 @@ build
     └── tmp
         └── buildtimes
 ```
+
+Reference:
+http://www.kubrynski.com/2014/08/debugging-openjdk.html
