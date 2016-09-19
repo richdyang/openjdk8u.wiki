@@ -8,7 +8,7 @@ Host JDK 1.7
 OpenJDK 8 doesn't work with the default llvm-clang compilers supplied with Mac OS X. So the first step is to download an older version of Xcode, which has the older gcc compilers available.
 
 Login to https://developer.apple.com/downloads/ with your Apple ID.
-Download Xcode 4.6.3 (release date June 13, 2013).
+Download Xcode 4.6.3 (release date June 13, 2013). http://adcdownload.apple.com/Developer_Tools/xcode_4.6.3/xcode4630916281a.dmg
 Create a directory called Xcode4 inside /Applications/, and put Xcode.app inside it. This ensures that you could still use the default Xcode6x for other purposes.
 
 ## Download the proper version of jdk8
