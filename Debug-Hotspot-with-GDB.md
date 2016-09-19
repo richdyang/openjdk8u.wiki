@@ -37,8 +37,8 @@ Right click on hotspot project -> "Debug As -> Debug Configurations -> C/C++ App
 
 ### Environment tab
 LD_LIBRARY_PATH=/opt/build/macosx-x86_64-normal-server-slowdebug/hotspot/linux_amd64_compiler2/debug
-JAVA_HOME=/opt/openjdk8u/build/linux-x86_64-normal-server-slowdebug/jdk
-CLASSPATH=.:/opt/openjdk8u/build/linux-x86_64-normal-server-slowdebug/jdk/bin:${project_classpath:hotspot-probe}
+JAVA_HOME=/opt/openjdk8u/build/macosx-x86_64-normal-server-slowdebug/jdk
+CLASSPATH=.:/opt/openjdk8u/build/macosx-x86_64-normal-server-slowdebug/jdk/bin:${project_classpath:hotspot-probe}
 
 Apply and save. 
 
