@@ -11,6 +11,7 @@ export ALT_JAVA_HOME=/Users/Richard/Projects/openjdk8u/build/macosx-x86_64-norma
 # Debug in Eclipse with GDB
 
 ## download Eclipse C/C++ or CDT plugin
+http://www.eclipse.org/cdt/downloads.php
 
 ## import hotspot project
 
