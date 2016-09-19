@@ -24,7 +24,7 @@ Run eclipse, choose "import project -> C/C++ -> Existing Code as Makefile Projec
 Right click on hotspot project -> properties -> C/C++ General -> Paths and Symbols -> Source Location -> choose "Add Folder", add `hotspot/src` directory
 
 ## Debug configuration
-Right click on hotspot project -> Debug As -> Debug Configurations -> C/C++ Application -> New
+Right click on hotspot project -> "Debug As -> Debug Configurations -> C/C++ Application -> New"
 
 ### Main tab
 - C/C++ Application: choose /User/Richard/openjdk8u/build/linux-x86_64-normal-server-slowdebug/jdk/bin/java
