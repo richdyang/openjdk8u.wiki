@@ -5,7 +5,7 @@
 Go to `/opt/openjdk8u/build/macosx-x86_64-normal-server-slowdebug/hotspot/bsd_amd64_compiler2/debug`,
 You can find a script named `hotspot`.
 ```bash
-$ cd openjdk8u/build/macosx-x86_64-normal-server-slowdebug/hotspot/bsd_amd64_compiler2/debug
+$ cd /opt/openjdk8u/build/macosx-x86_64-normal-server-slowdebug/hotspot/bsd_amd64_compiler2/debug
 $ export ALT_JAVA_HOME=/opt/openjdk8u/build/macosx-x86_64-normal-server-slowdebug/images/j2sdk-image
 $ ./hotspot -gdb Main
 ```
