@@ -1,1 +1,0 @@
-http://openjdk.java.net/groups/hotspot/
